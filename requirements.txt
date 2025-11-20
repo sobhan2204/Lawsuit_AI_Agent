@@ -1,0 +1,45 @@
+# Universal Credit Act 2025 Analyzer Requirements
+# Install with: pip install -r requirements.txt
+# Using FREE Groq API - No costs!
+
+# Core Dependencies (FREE!)
+groq==0.11.0
+python-dotenv==1.0.1
+
+# PDF Processing (for automated PDF extraction)
+PyPDF2==3.0.1
+pdfplumber==0.10.3
+
+# Data Processing (compatible versions)
+pandas==2.1.4
+numpy==1.26.4
+
+# Utilities
+requests==2.31.0
+json5==0.9.14
+
+# Optional: Streamlit UI
+streamlit==1.39.0
+streamlit-extras==0.4.2
+
+# Testing
+pytest==7.4.4
+pytest-cov==4.1.0
+pytest-asyncio==0.23.2
+
+# Code Quality
+black==24.1.1
+flake8==7.0.0
+isort==5.13.2
+mypy==1.8.0
+
+# Logging & Monitoring
+loguru==0.7.2
+
+# Development
+ipython==8.20.0
+jupyter==1.1.1
+
+# Note: If installing on OneDrive folder with hardlink errors, use:
+# uv add --link-mode=copy -r requirements.txt
+# Or: pip install --upgrade groq python-dotenv pypdf
